@@ -49,7 +49,3 @@
 
   </table>
 </div>
-
-<div align="center">
-  <b>Thanks for stopping by! ⭐️</b>
-</div>
