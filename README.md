@@ -42,7 +42,7 @@
   <a href="https://github.com/asiiapiazza/TesiTriennale" target="_blank">
     <img src="https://img.shields.io/badge/TesiTriennale-bachelor thesis-FFB347?style=for-the-badge&logo=github" height="25" />
   </a>
-  <a href="https://github.com/asiiapiazza/SpotifyLyric" target="_blank">
+  <a href="https://github.com/asiiapiazza/Lyrics-Card-Generator" target="_blank">
     <img src="https://img.shields.io/badge/SpotifyLyric-lyrics maker-1DB954?style=for-the-badge&logo=spotify&logoColor=white" height="25" />
   </a>
 </div>
